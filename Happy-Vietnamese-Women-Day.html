@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc 20/10</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-pink">
+    <div class="heading text-center marquee">
+        <span>
+        Chúc mẹ, các chị 20/10 luôn luôn vui vẻ, thật nhiều sức khỏe, nhiều tiền tiêu, nhiều sắc đẹp nhaaaaaa ❤️❤️❤️
+        </span>
+    </div>
+    <img src="gift.webp" alt="gift" class="gift" id="openModal">
+    
+    <!-- Modal -->
+    <div class="mymodal" id="imageModal">
+        <div class="modal-content">
+            <button class="close" id="closeModal">&times;</button>
+            <img src="giadinh.jpg" alt="Ảnh lớn" class="im">
+        </div>
+    </div>
+    <script>
+        const openBtn = document.getElementById('openModal');
+        const modal = document.getElementById('imageModal');
+        const closeBtn = document.getElementById('closeModal');
+
+        openBtn.onclick = () => modal.style.display = 'flex';
+        closeBtn.onclick = () => modal.style.display = 'none';
+        modal.onclick = (e) => {
+            if (e.target === modal) modal.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
